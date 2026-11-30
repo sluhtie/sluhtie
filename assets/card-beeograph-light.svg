@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="310" viewBox="0 0 600 310" fill="none" role="img" aria-label="Beeograph — Everything you are. One link. Live Spotify, Discord, GitHub &amp; Steam on a profile that actually looks like you."><title>Beeograph — Everything you are. One link. Live Spotify, Discord, GitHub &amp; Steam on a profile that actually looks like you.</title><style>
+        .rot{animation:rot 9s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+        .pop{transform-box:fill-box;transform-origin:center;animation:pop 2.8s ease-in-out infinite}
+        @keyframes pop{50%{transform:scale(1.12)}}
+        .lid{animation:lid 2.8s ease-in-out infinite}@keyframes lid{50%{transform:translateY(-6px)}}
+        .sweep{animation:sweep 5s ease-in-out infinite}
+        @keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(600px)}}
+        @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5b301"/><stop offset="1" stop-color="#ff7a1a"/></linearGradient>
+  <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5b30100"/><stop offset="0.5" stop-color="#f5b301"/><stop offset="1" stop-color="#f5b30100"/></linearGradient>
+  <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#f5b301" stop-opacity="0.14"/><stop offset="1" stop-color="#f5b301" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="600" height="310" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="600" height="310" fill="#ffffff"/>
+  <rect width="600" height="310" fill="url(#glow)"/>
+  <rect width="600" height="4" fill="url(#top)"/>
+  <rect class="sweep" width="200" height="4" fill="url(#sw)" opacity="0.9" style="mix-blend-mode:screen"/>
+</g>
+<rect x="0.5" y="0.5" width="599" height="309" rx="24" stroke="#e2ddf3"/>
+<g transform="translate(-6,-6)">
+  <rect x="40" y="40" width="52" height="52" rx="14" fill="#f5b301" fill-opacity="0.14" stroke="#f5b301" stroke-opacity="0.35"/>
+  <g transform="translate(66 66) scale(0.62) translate(-66 -66)"><g class="pop"><polygon points="76.4,64.0 66.0,70.0 55.6,64.0 55.6,52.0 66.0,46.0 76.4,52.0" fill="#f5b301" stroke-width="3" stroke-linejoin="round"/></g><polygon points="66.0,82.0 55.6,88.0 45.2,82.0 45.2,70.0 55.6,64.0 66.0,70.0" stroke="#f5b301" stroke-width="3" stroke-linejoin="round"/><polygon points="86.8,82.0 76.4,88.0 66.0,82.0 66.0,70.0 76.4,64.0 86.8,70.0" stroke="#f5b301" stroke-width="3" stroke-linejoin="round"/></g>
+</g>
+<text x="104" y="56" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.2" fill="#a86f00">LINK-IN-BIO · SAAS</text>
+<text x="104" y="86" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#16131f">Beeograph</text>
+<text x="40" y="140" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" fill="#5c5770"><tspan x="40" dy="0">Everything you are. One link. Live Spotify,</tspan><tspan x="40" dy="29">Discord, GitHub &amp; Steam on a profile that</tspan><tspan x="40" dy="29">actually looks like you.</tspan></text>
+<rect x="40" y="236" width="72" height="36" rx="18" fill="#f1eefc" stroke="#e2ddf3"/><text x="76" y="259" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3b3452">SaaS</text><rect x="119.6" y="236" width="147" height="36" rx="18" fill="#f1eefc" stroke="#e2ddf3"/><text x="193" y="259" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3b3452">Integrations</text><rect x="274.4" y="236" width="147" height="36" rx="18" fill="#f1eefc" stroke="#e2ddf3"/><text x="348" y="259" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3b3452">by Beeomatic</text>
+<text x="560" y="56" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#a39fb6">beeograph.com ↗</text>
+</svg>

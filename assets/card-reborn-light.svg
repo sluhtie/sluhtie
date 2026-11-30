@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="310" viewBox="0 0 600 310" fill="none" role="img" aria-label="Reborn — A native, open-source client for your Steam library. Written from scratch in Rust: fast, small, no embedded browser, no bloat."><title>Reborn — A native, open-source client for your Steam library. Written from scratch in Rust: fast, small, no embedded browser, no bloat.</title><style>
+        .rot{animation:rot 9s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+        .pop{transform-box:fill-box;transform-origin:center;animation:pop 2.8s ease-in-out infinite}
+        @keyframes pop{50%{transform:scale(1.12)}}
+        .lid{animation:lid 2.8s ease-in-out infinite}@keyframes lid{50%{transform:translateY(-6px)}}
+        .sweep{animation:sweep 5s ease-in-out infinite}
+        @keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(600px)}}
+        @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a00"/><stop offset="1" stop-color="#ff5e3a"/></linearGradient>
+  <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a0000"/><stop offset="0.5" stop-color="#ff8a00"/><stop offset="1" stop-color="#ff8a0000"/></linearGradient>
+  <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#ff8a00" stop-opacity="0.14"/><stop offset="1" stop-color="#ff8a00" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="600" height="310" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="600" height="310" fill="#ffffff"/>
+  <rect width="600" height="310" fill="url(#glow)"/>
+  <rect width="600" height="4" fill="url(#top)"/>
+  <rect class="sweep" width="200" height="4" fill="url(#sw)" opacity="0.9" style="mix-blend-mode:screen"/>
+</g>
+<rect x="0.5" y="0.5" width="599" height="309" rx="24" stroke="#e2ddf3"/>
+<g transform="translate(-6,-6)">
+  <rect x="40" y="40" width="52" height="52" rx="14" fill="#ff8a00" fill-opacity="0.14" stroke="#ff8a00" stroke-opacity="0.35"/>
+  <g transform="translate(66 66) scale(0.62) translate(-66 -66)"><g><animateTransform attributeName="transform" type="rotate" from="0 66 66" to="360 66 66" dur="9s" repeatCount="indefinite"/>
+<path d="M66 44a22 22 0 1 1-20.8 14.8" stroke="#ff8a00" stroke-width="4" stroke-linecap="round"/>
+<path d="M42 50l3.6 9.4 9.6-3.4" stroke="#ff8a00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M61 57v18l14-9z" fill="#ff8a00"/></g>
+</g>
+<text x="104" y="56" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.2" fill="#c25a00">OPEN SOURCE · RUST</text>
+<text x="104" y="86" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#16131f">Reborn</text>
+<text x="40" y="140" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" fill="#5c5770"><tspan x="40" dy="0">A native, open-source client for your Steam</tspan><tspan x="40" dy="29">library. Written from scratch in Rust: fast,</tspan><tspan x="40" dy="29">small, no embedded browser, no bloat.</tspan></text>
+<rect x="40" y="236" width="72" height="36" rx="18" fill="#f1eefc" stroke="#e2ddf3"/><text x="76" y="259" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3b3452">Rust</text><rect x="119.6" y="236" width="100" height="36" rx="18" fill="#f1eefc" stroke="#e2ddf3"/><text x="170" y="259" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3b3452">Windows</text><rect x="227.39999999999998" y="236" width="81" height="36" rx="18" fill="#f1eefc" stroke="#e2ddf3"/><text x="268" y="259" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#3b3452">Linux</text>
+<text x="560" y="56" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#a39fb6">github.com/playreborn/reborn ↗</text>
+</svg>

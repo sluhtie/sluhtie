@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="140" viewBox="0 0 1280 140" fill="none" role="img" aria-label="Thanks for stopping by"><title>Thanks for stopping by</title><style>
+    .wave{animation:wave 10s linear infinite}@keyframes wave{to{transform:translateX(-640px)}}
+    .wave2{animation:wave 16s linear infinite reverse}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="wv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c6cff"/><stop offset="0.5" stop-color="#ec5fb5"/><stop offset="1" stop-color="#7c6cff"/></linearGradient>
+<linearGradient id="fd" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="1280" height="140" fill="url(#fd)"/></mask></defs>
+<g mask="url(#m)">
+  <path class="wave" d="M0 46 q80 -22 160 0 t160 0 q80 -22 160 0 t160 0 q80 -22 160 0 t160 0 q80 -22 160 0 t160 0 q80 -22 160 0 t160 0 q80 -22 160 0 t160 0 q80 -22 160 0 t160 0 q80 -22 160 0 t160 0" stroke="url(#wv)" stroke-width="2.5" opacity="0.9"/>
+  <path class="wave2" d="M0 56 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0" stroke="url(#wv)" stroke-width="1.5" opacity="0.4"/>
+</g>
+<text x="640.0" y="118" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" fill="#a09bb8">crafted with care in Hamburg · thanks for stopping by</text>
+</svg>

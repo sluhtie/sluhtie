@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" fill="none" role="img" aria-label="Connor Welge — Creative Developer &amp; Designer"><title>Connor Welge — Creative Developer &amp; Designer</title><style>
+    .spin{transform-box:view-box;transform-origin:1010px 210px;animation:spin linear infinite}
+    .s1{animation-duration:26s} .s2{animation-duration:40s;animation-direction:reverse} .s3{animation-duration:60s}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .drift{animation:drift 14s ease-in-out infinite alternate}
+    .drift2{animation:drift 18s ease-in-out infinite alternate-reverse}
+    @keyframes drift{from{transform:translate(0,0)}to{transform:translate(40px,-25px)}}
+    .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-out infinite}
+    @keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
+    .in{opacity:0;animation:in .9s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}.d4{animation-delay:.7s}
+    .shine{animation:shine 6s linear infinite}
+    @keyframes shine{from{transform:translateX(-1280px)}to{transform:translateX(1280px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f4ff"/></linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c6cff"/><stop offset="0.55" stop-color="#ec5fb5"/><stop offset="1" stop-color="#ff9f6b"/></linearGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c6cff"/><stop offset="1" stop-color="#ec5fb5"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff0"/><stop offset="0.5" stop-color="#ffffff99"/><stop offset="1" stop-color="#fff0"/></linearGradient>
+  <radialGradient id="g1"><stop offset="0" stop-color="#7c6cff"/><stop offset="1" stop-color="#7c6cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop offset="0" stop-color="#ec5fb5"/><stop offset="1" stop-color="#ec5fb5" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" stroke="#2b2540" stroke-opacity="0.06"/>
+  </pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="gm"><rect width="1280" height="420" fill="url(#fade)"/></mask>
+  <clipPath id="clip"><rect width="1280" height="420" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)" mask="url(#gm)"/>
+  <g opacity="0.28">
+    <circle class="drift" cx="980" cy="160" r="300" fill="url(#g1)"/>
+    <circle class="drift2" cx="200" cy="420" r="260" fill="url(#g2)" opacity="0.7"/>
+  </g>
+  <ellipse cx="1010" cy="210" rx="150" ry="150" stroke="#5c5770" stroke-opacity="0.4" stroke-dasharray="2 7"/><g><animateTransform attributeName="transform" type="rotate" from="0 1010 210" to="360 1010 210" dur="26s" repeatCount="indefinite"/><circle cx="1160" cy="210" r="7" fill="#7c6cff"/><circle cx="1160" cy="210" r="18.2" fill="#7c6cff" opacity="0.18"/></g><ellipse cx="1010" cy="210" rx="110" ry="110" stroke="#5c5770" stroke-opacity="0.4" stroke-dasharray="2 7"/><g><animateTransform attributeName="transform" type="rotate" from="360 1010 210" to="0 1010 210" dur="40s" repeatCount="indefinite"/><circle cx="1120" cy="210" r="5" fill="#ec5fb5"/><circle cx="1120" cy="210" r="13.0" fill="#ec5fb5" opacity="0.18"/></g><ellipse cx="1010" cy="210" rx="190" ry="190" stroke="#5c5770" stroke-opacity="0.4" stroke-dasharray="2 7"/><g><animateTransform attributeName="transform" type="rotate" from="0 1010 210" to="360 1010 210" dur="60s" repeatCount="indefinite"/><circle cx="1200" cy="210" r="4" fill="#4cc9f0"/><circle cx="1200" cy="210" r="10.4" fill="#4cc9f0" opacity="0.18"/></g>
+  <circle cx="1010" cy="210" r="38" fill="url(#core)"/>
+  <circle cx="1010" cy="210" r="38" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+  <path d="M993 210a17 17 0 1 0 34 0a17 17 0 1 0-34 0" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>
+  <g transform="skewX(-20)"><rect class="shine" x="0" y="0" width="420" height="420" fill="url(#sh)" opacity="0.6"/></g>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="419" rx="28" stroke="#e2ddf3"/>
+
+<g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" class="in d1">
+  <text x="80" y="110" font-size="20" fill="#5c5770">~/sluhtie <tspan fill="#7c6cff">❯</tspan> hamburg, de</text>
+</g>
+<text class="in d2" x="76" y="198" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-3" fill="url(#name)">Connor Welge</text>
+<text class="in d3" x="80" y="250" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#16131f">Creative Developer &amp; Designer</text>
+<text class="in d3" x="80" y="290" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" fill="#5c5770">Websites, Discord bots, Minecraft plugins &amp; native apps.</text>
+<g class="in d4">
+  <rect x="80" y="322" width="248" height="42" rx="21" fill="#f1eefc" stroke="#e2ddf3"/>
+  <circle class="pulse" cx="104" cy="343" r="6" fill="#3ddc84"/>
+  <circle cx="104" cy="343" r="6" fill="#3ddc84"/>
+  <text x="122" y="349" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#3b3452">available for projects</text>
+</g>
+</svg>
