@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="48" viewBox="0 0 107 48" fill="none" role="img" aria-label="Mail"><title>Mail</title><style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="106" height="47" rx="24" fill="#1a1628" stroke="#2a2440"/>
+<g transform="translate(30 24)"><rect x="-10" y="-7.5" width="20" height="15" rx="3" stroke="#ec5fb5" stroke-width="2"/><path d="M-9-5.5l9 6.5 9-6.5" stroke="#ec5fb5" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="52" y="30" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f4f2ff">Mail</text>
+</svg>
