@@ -24,22 +24,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg"><img src="./assets/title-projects-light.svg" alt="02 Current projects" width="100%"></picture>
-
-<p align="center">
-  <a href="https://github.com/playreborn/reborn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-reborn-dark.svg"><img src="./assets/card-reborn-light.svg" alt="Reborn: a native, open-source Steam client written in Rust" width="49%"></picture></a>
-  <a href="https://orbt.gg/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-orbt-dark.svg"><img src="./assets/card-orbt-light.svg" alt="ORBT: all-in-one Discord bot and dashboard" width="49%"></picture></a>
-</p>
-<p align="center">
-  <a href="https://beeograph.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-beeograph-dark.svg"><img src="./assets/card-beeograph-light.svg" alt="Beeograph: everything you are, one link" width="49%"></picture></a>
-  <a href="https://shulker.studio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-shulker-dark.svg"><img src="./assets/card-shulker-light.svg" alt="shulker.studio: Minecraft plugins for Paper, Folia and Velocity" width="49%"></picture></a>
-</p>
-
-<p align="center"><sub>More work, client sites and case studies on <a href="https://www.cwcodes.de/"><b>cwcodes.de</b></a> · ORBT and Beeograph are built with <a href="https://github.com/beeomatic"><b>Beeomatic</b></a></sub></p>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg"><img src="./assets/title-stack-light.svg" alt="03 Tech and tools" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg"><img src="./assets/title-stack-light.svg" alt="02 Tech and tools" width="100%"></picture>
 
 <div align="center">
 
@@ -49,7 +34,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-connect-dark.svg"><img src="./assets/title-connect-light.svg" alt="04 Let's connect" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-connect-dark.svg"><img src="./assets/title-connect-light.svg" alt="03 Let's connect" width="100%"></picture>
 
 <p align="center">
   <a href="https://www.cwcodes.de/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img src="./assets/btn-portfolio-light.svg" alt="Portfolio: cwcodes.de" height="40"></picture></a>
