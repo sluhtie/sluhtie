@@ -150,131 +150,6 @@ def section(num, title):
     return fn
 
 
-# --------------------------------------------------------- project cards ---
-SPIN = '<animateTransform attributeName="transform" type="rotate" from="0 66 66" to="360 66 66" dur="9s" repeatCount="indefinite"/>'
-
-
-def icon_reborn(c):
-    return f"""<g>{SPIN}
-<path d="M66 44a22 22 0 1 1-20.8 14.8" stroke="{c}" stroke-width="4" stroke-linecap="round"/>
-<path d="M42 50l3.6 9.4 9.6-3.4" stroke="{c}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
-<path d="M61 57v18l14-9z" fill="{c}"/>"""
-
-
-def icon_orbt(c):
-    return f"""<circle cx="66" cy="66" r="12" fill="{c}"/>
-<ellipse cx="66" cy="66" rx="24" ry="9" stroke="{c}" stroke-width="3" transform="rotate(-25 66 66)"/>
-<g>{SPIN}<circle cx="90" cy="66" r="4" fill="{c}"/></g>"""
-
-
-def icon_beeo(c):
-    def hexa(cx, cy, r, fill=False):
-        import math
-        pts = " ".join(
-            f"{cx + r * math.cos(math.radians(60 * i + 30)):.1f},{cy + r * math.sin(math.radians(60 * i + 30)):.1f}"
-            for i in range(6)
-        )
-        return f'<polygon points="{pts}" {"fill" if fill else "stroke"}="{c}" stroke-width="3" stroke-linejoin="round"/>'
-
-    return (
-        f'<g class="pop">{hexa(66, 58, 12, True)}</g>'
-        + hexa(55.6, 76, 12)
-        + hexa(76.4, 76, 12)
-    )
-
-
-def icon_shulker(c):
-    return f"""<path d="M66 50l20 10v22l-20 10-20-10V60z" stroke="{c}" stroke-width="3" stroke-linejoin="round"/>
-<path d="M46 60l20 10 20-10M66 70v22" stroke="{c}" stroke-width="3" stroke-linejoin="round"/>
-<g class="lid"><path d="M66 38l20 10-20 10-20-10z" fill="{c}"/></g>"""
-
-
-PROJECTS = [
-    dict(
-        key="reborn", name="Reborn", kicker="OPEN SOURCE · RUST", accent="#ff8a00", accent2="#ff5e3a", ink="#c25a00",
-        icon=icon_reborn, url="github.com/playreborn/reborn",
-        lines=["A native, open-source client for your Steam", "library. Written from scratch in Rust: fast,",
-               "small, no embedded browser, no bloat."],
-        chips=["Rust", "Windows", "Linux"],
-    ),
-    dict(
-        key="orbt", name="ORBT", kicker="DISCORD BOT · DASHBOARD", accent="#6c7bff", accent2="#a35cff", ink="#4f5ae0",
-        icon=icon_orbt, url="orbt.gg",
-        lines=["Your server. A new dimension. An all-in-one", "Discord bot with a web dashboard: moderation,",
-               "tickets, leveling, giveaways and more."],
-        chips=["Next.js", "Discord", "by Beeomatic"],
-    ),
-    dict(
-        key="beeograph", name="Beeograph", kicker="LINK-IN-BIO · SAAS", accent="#f5b301", accent2="#ff7a1a", ink="#a86f00",
-        icon=icon_beeo, url="beeograph.com",
-        lines=["Everything you are. One link. Live Spotify,", "Discord, GitHub & Steam on a profile that",
-               "actually looks like you."],
-        chips=["SaaS", "Integrations", "by Beeomatic"],
-    ),
-    dict(
-        key="shulker", name="shulker.studio", kicker="MINECRAFT PLUGINS", accent="#b064ff", accent2="#ff5fb0", ink="#8a3ad6",
-        icon=icon_shulker, url="shulker.studio",
-        lines=["Plugins packed for your server. Lean code,", "configs that explain themselves, Folia-ready,",
-               "plus custom builds on request."],
-        chips=["Paper", "Folia", "Velocity"],
-    ),
-]
-
-
-def card(p):
-    def fn(t, mode):
-        W, H = 600, 310
-        a, a2 = p["accent"], p["accent2"]
-        ink = a if mode == "dark" else p["ink"]
-        style = """
-        .rot{animation:rot 9s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
-        .pop{transform-box:fill-box;transform-origin:center;animation:pop 2.8s ease-in-out infinite}
-        @keyframes pop{50%{transform:scale(1.12)}}
-        .lid{animation:lid 2.8s ease-in-out infinite}@keyframes lid{50%{transform:translateY(-6px)}}
-        .sweep{animation:sweep 5s ease-in-out infinite}
-        @keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(600px)}}
-        """
-        chips, x = [], 40
-        for c in p["chips"]:
-            w = len(c) * 9.4 + 34
-            chips.append(
-                f'<rect x="{x}" y="236" width="{w:.0f}" height="36" rx="18" fill="{t["chip"]}" stroke="{t["border"]}"/>'
-                f'<text x="{x + w / 2:.0f}" y="259" text-anchor="middle" font-family="{SANS}" font-size="15.5" '
-                f'font-weight="600" fill="{t["chip_text"]}">{escape(c)}</text>'
-            )
-            x += w + 8
-        lines = "".join(
-            f'<tspan x="40" dy="{0 if i == 0 else 29}">{escape(l)}</tspan>' for i, l in enumerate(p["lines"])
-        )
-        body = f"""
-<defs>
-  {grad("top", (0, a), (1, a2))}
-  {grad("sw", (0, a + "00"), (0.5, a), (1, a + "00"))}
-  <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="{a}" stop-opacity="{0.22 if mode == 'dark' else 0.14}"/><stop offset="1" stop-color="{a}" stop-opacity="0"/></radialGradient>
-  <clipPath id="c"><rect width="{W}" height="{H}" rx="24"/></clipPath>
-</defs>
-<g clip-path="url(#c)">
-  <rect width="{W}" height="{H}" fill="{t["card"]}"/>
-  <rect width="{W}" height="{H}" fill="url(#glow)"/>
-  <rect width="{W}" height="4" fill="url(#top)"/>
-  <rect class="sweep" width="200" height="4" fill="url(#sw)" opacity="0.9" style="mix-blend-mode:screen"/>
-</g>
-<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="24" stroke="{t["border"]}"/>
-<g transform="translate(-6,-6)">
-  <rect x="40" y="40" width="52" height="52" rx="14" fill="{a}" fill-opacity="0.14" stroke="{a}" stroke-opacity="0.35"/>
-  <g transform="translate(66 66) scale(0.62) translate(-66 -66)">{p["icon"](a)}</g>
-</g>
-<text x="104" y="56" font-family="{MONO}" font-size="14" font-weight="700" letter-spacing="1.2" fill="{ink}">{escape(p["kicker"])}</text>
-<text x="104" y="86" font-family="{SANS}" font-size="30" font-weight="800" letter-spacing="-0.5" fill="{t["text"]}">{escape(p["name"])}</text>
-<text x="40" y="140" font-family="{SANS}" font-size="20" fill="{t["muted"]}">{lines}</text>
-{''.join(chips)}
-<text x="560" y="56" text-anchor="end" font-family="{MONO}" font-size="14" fill="{t["faint"]}">{escape(p["url"])} ↗</text>
-"""
-        return svg(W, H, body, f'{p["name"]} — {" ".join(p["lines"])}', style)
-
-    return fn
-
-
 # --------------------------------------------------------------- terminal ---
 def terminal(t, mode):
     W = 900
@@ -331,29 +206,29 @@ STACK = [
 
 
 def stack(t, mode):
-    W = 900
-    rows, y = [], 30
-    for label, col, items in STACK:
-        rows.append(
-            f'<text x="40" y="{y + 26}" font-family="{MONO}" font-size="14" font-weight="700" '
-            f'letter-spacing="1.5" fill="{col}">{label.upper()}</text>'
-        )
-        x = 150
-        for i, it in enumerate(items):
-            w = len(it) * 9.2 + 44
-            rows.append(
-                f'<g class="ch" style="animation-delay:{i * 0.4:.1f}s">'
-                f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="40" rx="12" fill="{t["chip"]}" stroke="{t["border"]}"/>'
-                f'<circle cx="{x + 20:.0f}" cy="{y + 20}" r="4.5" fill="{col}"/>'
-                f'<text x="{x + 33:.0f}" y="{y + 26}" font-family="{SANS}" font-size="16" font-weight="600" '
-                f'fill="{t["chip_text"]}">{escape(it)}</text></g>'
+    """Compact, label-free tool list: chips flow into as few rows as fit."""
+    W, H_CHIP, GAP, ROW = 900, 34, 7, 44
+    chips = [(it, col) for _, col, items in STACK for it in items]
+    rows, row, x = [], [], 0
+    for it, col in chips:
+        w = len(it) * 7.5 + 34 + sum(c.isupper() for c in it) * 1.6
+        if row and x + w > W:
+            rows.append((row, x - GAP)); row, x = [], 0
+        row.append((it, col, w)); x += w + GAP
+    rows.append((row, x - GAP))
+    out = []
+    for r, (items, total) in enumerate(rows):
+        x, y = (W - total) / 2, r * ROW + 1
+        for it, col, w in items:
+            out.append(
+                f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="{H_CHIP}" rx="17" fill="{t["chip"]}" stroke="{t["border"]}"/>'
+                f'<circle cx="{x + 17:.0f}" cy="{y + 17}" r="4" fill="{col}"/>'
+                f'<text x="{x + 28:.0f}" y="{y + 22}" font-family="{SANS}" font-size="14.5" font-weight="600" '
+                f'fill="{t["chip_text"]}">{escape(it)}</text>'
             )
-            x += w + 10
-        y += 58
-    H = y + 14
-    style = ".ch{animation:ch 6s ease-in-out infinite}@keyframes ch{0%,100%{opacity:1}50%{opacity:.78}}"
-    body = f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="20" fill="{t["card"]}" stroke="{t["border"]}"/>' + "".join(rows)
-    return svg(W, H, body, "Tech stack: " + ", ".join(i for _, _, its in STACK for i in its), style)
+            x += w + GAP
+    H = len(rows) * ROW - (ROW - H_CHIP) + 2
+    return svg(W, H, "".join(out), "Tools: " + ", ".join(i for i, _ in chips))
 
 
 # ---------------------------------------------------------------- buttons ---
@@ -431,11 +306,9 @@ if __name__ == "__main__":
     write("terminal", terminal)
     write("stack", stack)
     write("footer", footer)
-    for num, key, title in [("01", "about", "About me"), ("02", "projects", "Current projects"),
-                            ("03", "stack", "Tech & tools"), ("04", "connect", "Let's connect")]:
+    for num, key, title in [("01", "about", "About me"), ("02", "stack", "Tech & tools"),
+                            ("03", "connect", "Let's connect")]:
         write(f"title-{key}", section(num, title))
-    for p in PROJECTS:
-        write(f"card-{p['key']}", card(p))
     for key, label, ico, col in BUTTONS:
         write(f"btn-{key}", button(label, ico, col))
     print("written:", len(list(OUT.glob("*.svg"))), "svg files")
